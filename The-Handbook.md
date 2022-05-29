@@ -1,4 +1,4 @@
-Welcome to the bluewave wiki! Well not really, this is just the additional reminders before installing.
+Welcome to the bluewave handbook! Let's just get to the point since that's what you're here for.
 
 -- SECTION 1 --
 
@@ -90,3 +90,5 @@ This lists out stuff that you can do, however not recommended. Only attempt thes
 -- SECTION 4 --
 
 If you made it all the way until here, then boom. You got all the stuff and info you probably need. It is best to test Blue Wave in a virtual machine. It can be created via. virtualisation software (Examples are VirtualBox and QEMU). It's just so that you'd know if you like it or not, so it can be decided if it will be installed soon on the PC you're probably using by now.
+
+Want to stay tuned about when a new ISO releases? Join the discord server! https://discord.gg/SQ9X3VPnta 

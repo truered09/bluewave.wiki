@@ -32,7 +32,8 @@ Default terminal: Alacritty
 Default kernel: linux-zen
 
 -- SECTION 2 --
-Like all operating systems, they have pros and cons in it.
+
+Like all operating systems, they have pros and cons in it. Remember, everything isn't perfect.
 
 Pros:
 1. Can possibly make your PC faster.

@@ -86,3 +86,7 @@ This lists out stuff that you can do, however not recommended. Only attempt thes
 1. Don't remove insanely important packages. (Example: GRUB)
 2. Dualbooting can be done if you still want to use Windows for specific purposes. However, this can distort system time, and can possibly lead to Windows overwriting the bootloader.
 3. Don't tinker it in the most extreme ways.
+
+-- SECTION 4 --
+
+If you made it all the way until here, then boom. You got all the stuff and info you probably need. It is best to test Blue Wave in a virtual machine. It can be created via. virtualisation software (Examples are VirtualBox and QEMU). It's just so that you'd know if you like it or not, so it can be decided if it will be installed soon on the PC you're probably using by now.

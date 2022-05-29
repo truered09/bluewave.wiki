@@ -5,6 +5,7 @@ Welcome to the bluewave wiki! Well not really, this is just the additional remin
 Here lists the default stuff on each version:
 
 (TSUNAMI)
+
 Default web browser: Brave
 
 Default package managers: Pacman, aura
@@ -23,6 +24,7 @@ Default kernel: linux-zen
 
 
 (SPLASH)
+
 Default web browser: Brave
 
 Default package managers: Pacman, aura
@@ -39,6 +41,7 @@ Default kernel: linux-lts
 
 
 (FLOW)
+
 Default web browser: Brave
 
 Default package managers: Pacman, aura

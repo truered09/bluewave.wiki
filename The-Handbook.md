@@ -91,4 +91,5 @@ This lists out stuff that you can do, however not recommended. Only attempt thes
 
 If you made it all the way until here, then boom. You got all the stuff and info you probably need. It is best to test Blue Wave in a virtual machine. It can be created via. virtualisation software (Examples are VirtualBox and QEMU). It's just so that you'd know if you like it or not, so it can be decided if it will be installed soon on the PC you're probably using by now.
 
+Pissed about a bug that's happening? Report it at the issues page! https://github.com/RisingYT/bluewave/issues
 Want to stay tuned about when a new ISO releases? Join the discord server! https://discord.gg/SQ9X3VPnta 

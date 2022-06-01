@@ -8,5 +8,5 @@ Pros:
 5. You can do whatever you want with it! (However, sometimes this comes with great risk.)
 
 Cons:
-1. Apps that you use are probably not available. (Current examples are Microsoft Office, Adobe Products, etc.)
+1. Apps that you use are probably not natively available. (Current examples are Microsoft Office, Adobe Products, etc.)
 2. Although Windows app support is built in, it may not work perfectly. (Wine, the thing that is used to make this happen, explains this in it's name. It's an acronym for Wine Is Not an Emulator.)

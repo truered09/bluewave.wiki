@@ -10,6 +10,8 @@ Worrying about viruses? You probably don't have to anymore. But ClamTK is preins
 
 Fearing of a broken system? Timeshift is already there in your system. If you choose the BTRFS option (only works if you are using a BTRFS filesystem), then it backs up instantly without consuming space. Pretty cool eh? 
 
+Want to distrohop/swap to another OS? You can do that via. usbimager. Which is already installed. Install an ISO you want, flash it via the app I just mentioned, type in your password if asked, patiently wait, and bam! You now have a bootable USB. Remember to boot from it to install the thing you just flashed on it.
+
 And there you have it. You're fully ready to go. Have fun in the world of Linux!
 
 

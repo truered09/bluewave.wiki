@@ -1,4 +1,4 @@
-Here lists the default stuff on each version:
+Before you install, you must note on what are the default programs for each version to do a specific task
 
 (TSUNAMI)
 

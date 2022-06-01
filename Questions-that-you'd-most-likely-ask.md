@@ -1,1 +1,0 @@
-You've read the handbook already? Good. You can read this if you want to. But it seems like you really do want some questions answered.

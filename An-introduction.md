@@ -3,16 +3,19 @@ Now, as you may know, Blue Wave is an Arch based distro mostly aimed towards beg
 --TSUNAMI--
 
 RAM: 1.5GB+
+
 Disk space: 30GB+
 
 --SPLASH--
 
 RAM: 1GB+
+
 Disk space: 15GB+
 
 --FLOW--
 
 RAM: N/A
+
 Disk space: N/A
 
 I don't know on how to add a CPU requirement. But what I'd recommend is a CPU that's 1.6GHz+, and 2 cores+.

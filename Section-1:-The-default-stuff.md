@@ -52,9 +52,9 @@ Default package managers: Pacman, aura
 
 Default text editor: (N/A)
 
-Default file manager: (N/A)
+Default file manager: lf
 
-Default window manager: (N/A)
+Default window manager: awesome
 
 Default terminal: Alacritty
 

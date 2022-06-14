@@ -14,8 +14,6 @@ Disk space: 15GB+
 
 --FLOW--
 
-RAM: N/A
+RAM: 800MB+
 
-Disk space: N/A
-
-I don't know on how to add a CPU requirement. But what I'd recommend is a CPU that's 1.6GHz+, and 2 cores+.
+Disk space: 10GB+

@@ -48,9 +48,9 @@ Default kernel: linux-lts
 
 Default web browser: Brave
 
-Default package managers: Pacman, aura
+Default package managers: Pacman
 
-Default text editor: (N/A)
+Default text editor: vim
 
 Default file manager: lf
 

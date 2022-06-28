@@ -50,7 +50,7 @@ Default web browser: Brave
 
 Default package managers: Pacman
 
-Default text editor: vim
+Default text editor: neovim
 
 Default file manager: lf
 

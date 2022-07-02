@@ -1,6 +1,6 @@
 Trying to download a version now eh? Not so fast bucko! I'll give a more in depth description of each version.
 
-Tsunami is the standard version. Intended for, well, normal and average computers. It can be used for almost anything!
+Tsunami is the standard version. Intended for normal and average computers. It can be used for almost anything!
 
 Splash is the lightweight version. Aimed for old PCs, it only has the applications you'd really need.
 

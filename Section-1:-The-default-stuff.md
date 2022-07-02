@@ -1,6 +1,6 @@
 Before you install, you must note on what are the default programs for each version to do a specific task.
 
-(TSUNAMI)
+---TSUNAMI---
 
 Default web browser: Brave
 
@@ -16,14 +16,12 @@ Default Office suite: OnlyOffice
 
 Default desktop environment: Xfce
 
-Default antivirus: ClamTK
-
 Default terminal: Alacritty
 
 Default kernel: linux-zen
 
 
-(SPLASH)
+---SPLASH---
 
 Default web browser: Brave
 
@@ -37,14 +35,12 @@ Default file manager: PCManFM-Qt
 
 Default desktop environment: LXQt
 
-Default antivirus: ClamTK
-
 Default terminal: Alacritty
 
 Default kernel: linux-lts
 
 
-(FLOW)
+---FLOW---
 
 Default web browser: Brave
 

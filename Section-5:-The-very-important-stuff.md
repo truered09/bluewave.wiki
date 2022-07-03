@@ -12,6 +12,8 @@ Fearing of a broken system? Timeshift is already there in your system. If you ch
 
 Want to distrohop/swap to another OS? You can do that via. usbimager. Which is already installed. Install an ISO you want, flash it via the app I just mentioned, type in your password if asked, patiently wait, and bam! You now have a bootable USB. Remember to boot from it to install the thing you just flashed on it.
 
+And finally, did you want to know if Blue Wave is spying on you? Nope. Unlike Microsoft Windows, Blue Wave is incapable of doing so. Now that's real user privacy!
+
 And there you have it. You're fully ready to go. Have fun in the world of Linux!
 
 

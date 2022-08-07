@@ -2,15 +2,15 @@ Now, as you may know, Blue Wave is an Arch based distro mostly aimed towards beg
 
 ---TSUNAMI---
 
-RAM: 1.5GB+
+RAM: 1GB+
 
-Disk space: 30GB+
+Disk space: 20GB+
 
 ---SPLASH---
 
-RAM: 1GB+
+RAM: 700MB+
 
-Disk space: 15GB+
+Disk space: 10GB+
 
 ---FLOW---
 

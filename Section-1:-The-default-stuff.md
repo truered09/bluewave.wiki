@@ -42,11 +42,7 @@ Default kernel: linux-lts
 
 ---FLOW---
 
-Default web browser: Brave
-
 Default package managers: Pacman
-
-Default text editor: neovim
 
 Default file manager: lf
 

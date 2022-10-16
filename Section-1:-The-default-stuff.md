@@ -44,8 +44,6 @@ Default kernel: linux-lts
 
 Default package managers: Pacman
 
-Default file manager: lf
-
 Default window manager: awesome
 
 Default terminal: Alacritty

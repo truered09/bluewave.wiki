@@ -8,7 +8,7 @@ Incase you're asking yourself "Do I need to use the terminal 24/7 like those mem
 
 Worrying about viruses? You probably don't have to anymore. Most viruses are not compatible with Linux. (I mentioned it earlier in the guide)
 
-Fearing of a broken system? Timeshift is already there in your system. If you choose the BTRFS option (only works if you are using a BTRFS filesystem), then it backs up instantly without consuming space. Pretty cool eh? 
+Fearing of a broken system? Timeshift is already preinstalled. If you choose the BTRFS option (only works if you are using a BTRFS filesystem), then it backs up instantly as soon as you tell it to without consuming any space. Pretty cool eh? 
 
 Want to distrohop/swap to another OS? You can do that via. usbimager. Which is already installed. Install an ISO you want, flash it via the app I just mentioned, type in your password if asked, patiently wait, and bam! You now have a bootable USB. Remember to boot from it to install the thing you just flashed on it.
 

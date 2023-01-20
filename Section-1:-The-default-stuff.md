@@ -40,7 +40,7 @@ Default terminal: Alacritty
 Default kernel: linux-lts
 
 
----FLOW---
+---DEPTHS---
 
 Default package managers: Pacman
 
